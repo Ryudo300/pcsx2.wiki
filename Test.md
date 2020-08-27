@@ -1,0 +1,3 @@
+| `Region`     | `OS`               | `CPU`                       | `GPU`             | `Revision`        | `Graphics`     | `Sound/Pad`  | `Comments`  |
+| :----------: | :----------------: | :-------------------------: | :---------------: | :---------------: | :------------: | :----------: | ----------- |
+| NTSC-U       | Windows 10 Pro x64 | AMD Ryzen 5 3600 @ 3.60 GHz | AMD R9-280 @ 3 GB | v1.7.0 (dev-1337) | GSdx 9001 AVX2 | SPU2-X       | **`BIOS:`** USA 2.30, Game runs so good, omgwow.
